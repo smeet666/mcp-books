@@ -74,7 +74,7 @@
     "audit:floors": "node scripts/audit-floors.mjs"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "mcp-archiveorg": "^2.1.0",
     "mcp-databnf": "^2.2.0",
     "mcp-libraryofcongress": "^3.1.0",
